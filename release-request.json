@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.2.25",
-  "archiveSha256": "59f934d8fc8f3d3c6a2e046ff57b3de053381367549364462ab12d1b47404674",
-  "sha256": "fb43667d785f33fbdbf2176eb772fb8005ce73242d12d672652ce6485e7b46a3",
-  "notes": "Reminders now use only your saved wording, with no added household-status announcement. Offline reminder delivery and household conditions are preserved."
+  "versionCode": 29,
+  "versionName": "0.2.27",
+  "archiveSha256": "88a5447b37703c01b7ff507ac0642b302c66513fec10c3de1178176481315a7e",
+  "sha256": "064f1856e53c789f16996e5a825ae84fd1d127a3fc80457e012d9800f1eb30d8",
+  "notes": "Home server mode checks the other phone only when you leave home or tap Test. Set it up on both phones using their separate pairing codes. This update also improves location and Wi-Fi triggers and keeps reminders quiet during Do Not Disturb."
 }
